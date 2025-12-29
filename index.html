@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelGo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="airplane.png">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+
+
+    <nav class="navbar">
+
+        <div class="logo">TravelGo</div>
+
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+              <li><a href="dest.html">Destinations</a></li>
+                <li><a href="pack.html">Packages</a></li>
+                  <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="icons">
+            <button id="darkmode">🌙</button>
+            <div class="menu" onclick="toggleMenu()">☰</div>
+
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <h1>Discover the World</h1>
+        <p>Travel • Explore • Experience</p>
+        <button id="explore-btn">Book Now</button>
+        
+
+    </section>
+
+    <section id="destinations" class="section">
+        <h2>Popular Destinations</h2>
+        <div class="cards">
+
+            <div class="card"><img src="https://picsum.photos/400/300/?paris">
+<h3>paris</h3></div>
+            <div class="card"><img src="https://picsum.photos/400/300/?goa"><h3>Goa</h3></div>
+            <div class="card"><img src="https://picsum.photos/400/300/?dubai"><h3>Dubai</h3></div>
+            <div class="card"><img src="https://picsum.photos/400/300/?london"><h3>London</h3></div>
+        </div>
+    </section>
+
+    <section id="packages" class="section dark">
+        <h2>Tour Packages</h2>
+        <div class="packages">
+            <div class="package">
+                <h3>Basic</h3>
+                <p>3 Days / 2 Nights</p>
+                <span>₹15,000</span>
+                
+                <button  class="selectbtn">Select</button>
+            </div>
+            <div class="package">
+                <h3>Premium</h3>
+                <p>5 Days / 4 Nights</p>
+                <span>₹35,000</span>
+                <button class="selectbtn">Select</button>
+            </div>
+            <div class="package">
+                <h3>Luxury</h3>
+                <p>7 Days / 6 Nights</p>
+                <span>₹55,000</span>
+                <button class="selectbtn">Select</button>
+            </div>
+        </div>
+    </section>
+    <section id="gallery" class="section">
+
+        <h2>Travel Gallery</h2>
+        <div class="gallery">
+            <img src="https://picsum.photos/400/300?random/beach">
+            <img src="https://picsum.photos/400/300?random/mountain">
+            <img src="https://picsum.photos/400/300?random/city">
+            <img src="https://picsum.photos/400/300?random/travel">
+
+
+        </div>
+    </section>
+    <section id="contact" class="section dark">
+
+        <h2>ContactUs</h2>
+        <form  class="contact-form">
+            <input type="text" placeholder="Name">
+            <input type="email" placeholder="Email">
+             <textarea placeholder="Message"></textarea>
+    <button>Send</button>
+        
+        </form>
+    </section>
+
+    <footer>
+  © 2025 TravelGo | All Rights Reserved
+</footer>
+    
+
+
+  <script src="script.js"></script>  
+</body>
+</html>
